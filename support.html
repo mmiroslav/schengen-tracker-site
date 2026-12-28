@@ -37,9 +37,9 @@
           <a class="contact-email" href="mailto:miroslav.p.milivojevic@gmail.com?subject=Schengen%20Tracker%20Support">miroslav.p.milivojevic@gmail.com</a>
         </div>
         <div class="contact-tip">
-          <p>For a bug report, please include:</p>
+          <p>What to include in a bug report</p>
           <ul>
-            <li>Your app version and iOS version.</li>
+            <li>Your device model, app version and iOS or iPadOS version.</li>
             <li>What happened and what you expected.</li>
             <li>Steps to reproduce it, if you know them.</li>
           </ul>
@@ -56,28 +56,49 @@
           <details open>
             <summary>How are Schengen days counted?</summary>
             <div class="faq-answer">
-              <p>The app counts unique Schengen days in the 180-day window ending on the day being checked. Entry and exit days are included, and entering and leaving on the same day counts as one day.</p>
-              <p>A day crossing between Schengen and a country outside Schengen counts as a Schengen day. Moving between Schengen countries does not count the same day twice.</p>
+              <p>The standard rule allows up to 90 days in any 180-day period across the Schengen area. On each date, the app looks at that day and the previous 179. Older days drop out one at a time.</p>
+              <p>Arrival and departure both count. A visit from Friday to Sunday uses three days. A same-day visit counts once. If you cross a border, that day counts once whenever either country is in Schengen.</p>
+              <p>For example, 10 days in France and five separate days in Spain use 15 days. That leaves 75 today if those are your only Schengen visits in the past 180 days.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I get started?</summary>
+            <div class="faq-answer">
+              <p>Choose the country where you usually live and tap <strong>Continue</strong>. Before adding a stay, you can select <strong>See an example with two trips</strong>. Choose <strong>Close example</strong> to return to your own records. The sample never changes your personal history or reminders.</p>
+              <p>In Timeline, tap <strong>Add your first stay</strong> and enter all Schengen visits in the last 180 days, including one still in progress. If you haven’t visited during that time, choose <strong>I haven’t visited in this period</strong> to start with zero days used.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Why does the count change when I select another date?</summary>
+            <div class="faq-answer">
+              <p>Dashboard shows the 180 days ending today. Calendar shows the 180 days ending on the date you tap. The monthly summary covers only the displayed month, through today for the current month.</p>
+              <p>Future dates are projections. If a stay is still open, the app assumes you remain there through the selected date. Record your departure when you leave.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Is Schengen the same as the EU?</summary>
+            <div class="faq-answer">
+              <p>No. Ireland and Cyprus are EU members but are currently outside Schengen. Switzerland, Norway, Iceland and Liechtenstein are part of Schengen despite being outside the EU.</p>
             </div>
           </details>
           <details>
             <summary>How do I add, change, or delete a stay?</summary>
             <div class="faq-answer">
-              <p>Open Timeline and tap the plus button to add a stay. Choose a country, enter the entry date, and add an exit date if the stay has ended.</p>
-              <p>Tap an existing stay to edit it. Swipe left on a stay in Timeline to find the Delete action. The app checks for conflicting dates before saving.</p>
+              <p>In Timeline, tap <strong>Add your first stay</strong> or the plus button. Choose a destination and set your arrival and departure dates. If you’re still there, turn on <strong>I’m still here</strong>. Check the preview and tap <strong>Save stay</strong>.</p>
+              <p>Tap a stay to edit it, or swipe left to delete it. For an open stay, use <strong>Record departure</strong> when you leave. If two visits overlap, check the dates. You can share a single travel day between consecutive stays.</p>
             </div>
           </details>
           <details>
             <summary>What if I know I was in Schengen, but not which country?</summary>
             <div class="faq-answer">
-              <p>Add a Schengen-unknown stay. These days count toward your Schengen usage, but are not assigned to an individual country’s totals.</p>
+              <p>Choose <strong>Schengen (country unknown)</strong> under Destination. Those days count towards your Schengen total without being attributed to a specific country.</p>
             </div>
           </details>
           <details>
             <summary>What are estimated home-country days?</summary>
             <div class="faq-answer">
-              <p>The app can fill gaps between recorded stays with estimated time in your home country for analytics and calendar context. Estimates are visually distinguished from recorded stays.</p>
-              <p>By default, Schengen allowance calculations and warnings use your explicitly recorded stays, including Schengen-unknown stays. Estimated gaps are excluded unless the profile is configured to include them.</p>
+              <p>The app marks gaps in your travel history as estimated time at home. Those days appear separately and do not affect your Schengen count or reminders. If you were away, tap the gap to add the missing stay.</p>
+              <p>Change your usual place of residence under <strong>Settings → Home country</strong>. If you live in Schengen, make sure to record any days there that should count.</p>
             </div>
           </details>
           <details>
@@ -89,22 +110,22 @@
           <details>
             <summary>How do I enable reminders?</summary>
             <div class="faq-answer">
-              <p>Open Settings in the app and use Request Permission in the Notifications section. If you previously declined, allow notifications for Schengen Tracker in your iPhone’s Settings.</p>
-              <p>The app schedules local warnings for 14, 7, 3, 1, and 0 days remaining, plus overstay. It refreshes the schedule when you open the app and after you change your stays. Keep your records up to date; notification delivery also depends on your iOS notification settings.</p>
+              <p>Open <strong>Settings → Reminders</strong> and turn on <strong>Day limit alerts</strong>. Allow notifications when prompted. If you previously declined, tap <strong>Open notification settings</strong> to change the permission on your device.</p>
+              <p>The app schedules local reminders for 14, 7, 3, 1 and 0 days left and when you exceed 90 days. The schedule refreshes when you open the app or change a stay. Delivery also depends on your device’s notification settings.</p>
             </div>
           </details>
           <details>
             <summary>Can I back up or transfer my travel records?</summary>
             <div class="faq-answer">
-              <p>Yes. In the app, open Settings → Data → Export Travel Records to save a JSON file. Use Import Travel Records to load a previously exported file.</p>
-              <p>Importing replaces the current profile’s travel records after confirmation. Export a copy first if you want to keep the existing records. Exported files contain your dates, countries, and any notes; choose where to store or share them carefully.</p>
+              <p>Open <strong>Settings → Travel records → Export a backup</strong> to save a JSON file. To restore it, choose <strong>Import a backup</strong> on the destination device.</p>
+              <p><strong>Importing replaces all current stays after confirmation.</strong> Export a copy first if you want to keep them. The file contains your travel dates, destinations and notes. Store it privately.</p>
               <p>The app does not automatically sync records between devices.</p>
             </div>
           </details>
           <details>
             <summary>How do I remove my data?</summary>
             <div class="faq-answer">
-              <p>Delete individual stays from Timeline. To remove the app and its local data, use Delete App in iOS. Offloading the app keeps its documents and data.</p>
+              <p>Delete individual stays from Timeline. To remove the app and its local data, use Delete App in iOS or iPadOS. Offloading the app keeps its documents and data.</p>
               <p>Exported files and device backups are separate copies. Manage or delete them in the service or location where you saved them. Read the <a href="privacy.html#retention">data retention and deletion section</a> of our privacy policy for more details.</p>
             </div>
           </details>
@@ -112,7 +133,7 @@
             <summary>Does the app confirm that I am allowed to enter or stay?</summary>
             <div class="faq-answer">
               <p>No. Schengen Tracker is a personal counter based on the records you provide. It does not provide legal advice, verify border records, or decide your immigration status. Visa conditions and residence rights can affect which rules apply to you.</p>
-              <p>Check with the relevant authorities. The European Commission also provides <a href="https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en">official information and a short-stay calculator</a>.</p>
+              <p>Check with the relevant authorities. The European Commission also provides <a href="https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en">official information and a short-stay calculator</a>.</p>
             </div>
           </details>
         </div>
@@ -120,7 +141,7 @@
 
       <aside class="document-note">
         <h2>Your records stay on your device</h2>
-        <p>Support cannot see or recover your travel history unless you choose to send it. Share only the information needed to explain your issue. See our <a href="privacy.html">privacy policy</a> for how support emails are handled.</p>
+        <p>Support has no copy of your travel history and cannot restore lost stays for you. Share only the information needed to explain your issue. See our <a href="privacy.html">privacy policy</a> for how support emails are handled.</p>
       </aside>
     </main>
 
