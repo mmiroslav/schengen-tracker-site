@@ -20,4 +20,6 @@ After the app is publicly available, verify the product page for Apple ID 680788
 
 ## Maintenance
 
+When changing the stylesheet or dashboard image, run `shasum -a 256 assets/styles.css assets/dashboard.png` in this folder. Set each changed file’s `?v=` value to the first 12 characters of its hash in every HTML reference. Publish those pages and assets together. Check both the site root and `index.html` in a browser that visited the previous version.
+
 Update the instructions and image when the app changes. Review the policy, dates and App Store privacy answers whenever data practices change. The support address is miroslav.p.milivojevic@gmail.com.
